@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | NovaSpace Luxury Design Studio</title>
+  <meta name="description" content="Explore NovaSpace's showcase of luxury villas, penthouses, commercial flagships, and exterior landscape architecture projects worldwide." />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+  <div id="preloader">
+    <img src="/logo.svg" alt="NovaSpace Logo" class="loader-logo" />
+    <div class="loader-bar"><div class="loader-progress"></div></div>
+  </div>
+
+  <div class="custom-cursor"></div>
+  <div class="custom-cursor-follower"></div>
+
+  <!-- Page Wrapper Frame (1.5px Deep Pink Border) -->
+  <div class="page-wrapper">
+
+    <!-- Header -->
+    <header class="header">
+      <div class="container nav-container">
+        <a href="index.html" class="nav-logo"><img src="/logo.svg" alt="NovaSpace Studio" /></a>
+        <nav>
+          <ul class="nav-menu">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About Us</a></li>
+            <li><a href="services.html" class="nav-link">Services</a></li>
+            <li><a href="portfolio.html" class="nav-link active">Portfolio</a></li>
+            <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+            <li><a href="testimonials.html" class="nav-link">Testimonials</a></li>
+            <li><a href="blog.html" class="nav-link">Blog</a></li>
+            <li><a href="faq.html" class="nav-link">FAQ</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+            <li class="nav-cta"><a href="contact.html" class="btn btn-primary">Book Consultation</a></li>
+          </ul>
+        </nav>
+        <button class="mobile-toggle" aria-label="Toggle Navigation"><span></span><span></span><span></span></button>
+      </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1600&q=80" alt="Portfolio Banner" class="page-hero-bg" />
+      <div class="container page-hero-content">
+        <h1 class="page-hero-title">Selected Works &amp; Masterpieces</h1>
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="breadcrumb-separator">/</span>
+          <span>Portfolio</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Grid & Filter Section -->
+    <section class="section-padding">
+      <div class="container">
+
+        <!-- Category Filters -->
+        <div class="filter-container">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="villa">Luxury Villas</button>
+          <button class="filter-btn" data-filter="interior">Interior Architecture</button>
+          <button class="filter-btn" data-filter="exterior">Exterior &amp; Facade</button>
+          <button class="filter-btn" data-filter="commercial">Commercial</button>
+          <button class="filter-btn" data-filter="landscape">Landscape</button>
+        </div>
+
+        <!-- Portfolio Cards Grid -->
+        <div class="grid-3" id="portfolio-grid">
+
+          <!-- 1. Villa Seraphina -->
+          <div class="portfolio-card filter-item" data-category="villa">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80" alt="Villa Seraphina" class="portfolio-img" />
+            <div class="portfolio-overlay">
+              <span class="portfolio-category">Luxury Villa</span>
+              <h3 class="portfolio-title">Villa Seraphina</h3>
+              <p style="color: rgba(255,255,255,0.8); font-size: 0.85rem; margin-bottom: 12px;">Monte Carlo • 1,400 sq.m Estate</p>
+              <a href="project-details.html?id=seraphina" class="portfolio-btn" aria-label="View Project Details">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- 2. The Pinnacle Penthouse -->
+          <div class="portfolio-card filter-item" data-category="interior">
+            <img src="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=800&q=80" alt="The Pinnacle Penthouse" class="portfolio-img" />
+            <div class="portfolio-overlay">
+              <span class="portfolio-category">Interior Architecture</span>
+              <h3 class="portfolio-title">The Pinnacle Penthouse</h3>
+              <p style="color: rgba(255,255,255,0.8); font-size: 0.85rem; margin-bottom: 12px;">Dubai Marina • Sky Residence</p>
+              <a href="project-details.html?id=pinnacle" class="portfolio-btn" aria-label="View Project Details">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- 3. Elysium Estate -->
+          <div class="portfolio-card filter-item" data-category="landscape">
+            <img src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=800&q=80" alt="Elysium Estate" class="portfolio-img" />
+            <div class="portfolio-overlay">
+              <span class="portfolio-category">Landscape &amp; Pavilion</span>
+              <h3 class="portfolio-title">Elysium Estate</h3>
+              <p style="color: rgba(255,255,255,0.8); font-size: 0.85rem; margin-bottom: 12px;">Beverly Hills • Infinity Grounds</p>
+              <a href="project-details.html?id=elysium" class="portfolio-btn" aria-label="View Project Details">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- 4. Lumina Flagship Boutique -->
+          <div class="portfolio-card filter-item" data-category="commercial">
+            <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=800&q=80" alt="Lumina Flagship Boutique" class="portfolio-img" />
+            <div class="portfolio-overlay">
+              <span class="portfolio-category">Commercial Retail</span>
+              <h3 class="portfolio-title">Lumina Fine Jewelry Store</h3>
+              <p style="color: rgba(255,255,255,0.8); font-size: 0.85rem; margin-bottom: 12px;">Paris • Place Vendôme</p>
+              <a href="project-details.html?id=lumina" class="portfolio-btn" aria-label="View Project Details">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- 5. Maison Noir Facade -->
+          <div class="portfolio-card filter-item" data-category="exterior">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" alt="Maison Noir Facade" class="portfolio-img" />
+            <div class="portfolio-overlay">
+              <span class="portfolio-category">Exterior &amp; Facade</span>
+              <h3 class="portfolio-title">Maison Noir Residence</h3>
+              <p style="color: rgba(255,255,255,0.8); font-size: 0.85rem; margin-bottom: 12px;">Zurich • Sintered Stone Facade</p>
+              <a href="project-details.html?id=maison-noir" class="portfolio-btn" aria-label="View Project Details">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- 6. Solstice Cliff Villa -->
+          <div class="portfolio-card filter-item" data-category="villa">
+            <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80" alt="Solstice Cliff Villa" class="portfolio-img" />
+            <div class="portfolio-overlay">
+              <span class="portfolio-category">Luxury Villa</span>
+              <h3 class="portfolio-title">Solstice Cliff Villa</h3>
+              <p style="color: rgba(255,255,255,0.8); font-size: 0.85rem; margin-bottom: 12px;">Santorini • Aegean Cliffside</p>
+              <a href="project-details.html?id=solstice" class="portfolio-btn" aria-label="View Project Details">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col footer-brand">
+            <img src="/logo.svg" alt="NovaSpace Studio" style="height: 52px; width: auto; filter: brightness(0) invert(1);" />
+            <p>International award-winning studio creating luxury interior architecture, exterior elevation design, and bespoke landscape environments.</p>
+            <div class="footer-socials">
+              <a href="#" class="social-icon">IG</a><a href="#" class="social-icon">IN</a><a href="#" class="social-icon">PT</a><a href="#" class="social-icon">FB</a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <div class="footer-links">
+              <a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">Services</a><a href="portfolio.html">Portfolio</a><a href="gallery.html">Gallery</a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Services</h4>
+            <div class="footer-links">
+              <a href="services.html">Interior Architecture</a><a href="services.html">Exterior Facade</a><a href="services.html">Luxury Villa Design</a><a href="services.html">Landscape Architecture</a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Newsletter</h4>
+            <p style="color: rgba(255,255,255,0.7); font-size: 0.9rem; margin-bottom: 15px;">Subscribe for luxury architectural journals.</p>
+            <form class="newsletter-form">
+              <input type="email" class="newsletter-input" placeholder="Your email..." required />
+              <button type="submit" class="btn btn-primary" style="padding: 10px 20px;">Subscribe</button>
+            </form>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <div>&copy; 2026 NovaSpace Studio. All Rights Reserved.</div>
+          <div>Developed by <strong>Skylar Web</strong></div>
+        </div>
+      </div>
+    </footer>
+
+    <button class="back-to-top">↑</button>
+    <a href="https://wa.me/1234567890" target="_blank" rel="noopener noreferrer" class="whatsapp-float">💬</a>
+  </div>
+
+  <script src="/js/script.js"></script>
+</body>
+</html>

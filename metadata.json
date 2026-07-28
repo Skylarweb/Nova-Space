@@ -1,0 +1,6 @@
+{
+  "name": "NovaSpace - Interior & Exterior Design",
+  "description": "World-class luxury multi-page website for NovaSpace Interior & Exterior Design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
